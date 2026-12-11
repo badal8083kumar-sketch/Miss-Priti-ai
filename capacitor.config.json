@@ -1,0 +1,6 @@
+{
+  "appId": "com.misspriti.chat",
+  "appName": "Miss Priti",
+  "webDir": "mobile",
+  "bundledWebRuntime": false
+}
